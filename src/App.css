@@ -1,0 +1,98 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1e1e97, #4318a5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page {
+  display: flex;
+  gap: 2rem;
+}
+
+.card, .list-card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 2rem;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  animation: fadeIn 0.8s ease;
+}
+
+.title {
+  margin-bottom: 1.5rem;
+  color: #1e1e97;
+  font-size: 1.4rem;
+  border-bottom: 2px solid #1e1e97;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+
+.input-group {
+  margin-bottom: 1rem;
+}
+
+.input-group input {
+  width: 300px;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #1e1e97;
+  box-shadow: 0 0 6px rgba(30,30,151,0.4);
+}
+
+.btn {
+  width: 100%;
+  padding: 0.7rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  background: #1e1e97;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  background: #3217a8;
+}
+
+.error {
+  color: red;
+  font-size: 0.85rem;
+  margin-top: -0.5rem;
+  margin-bottom: 0.7rem;
+}
+
+.list-card h3 {
+  margin-bottom: 1rem;
+  color: #1e1e97;
+}
+
+.list-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.list-card li {
+  background: #1e1e97;
+  padding: 0.6rem;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
